@@ -118,4 +118,4 @@
 - id: elevenlabs-dublagem-ead
   title: Dublagem automática de cursos EAD usando ElevenLabs
   tool: elevenlabs
-  status: pending
+  status: done
