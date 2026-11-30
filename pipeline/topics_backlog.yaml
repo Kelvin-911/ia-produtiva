@@ -119,3 +119,23 @@
   title: Dublagem automática de cursos EAD usando ElevenLabs
   tool: elevenlabs
   status: done
+- id: crm-notion-ia
+  title: Como estruturar um CRM de vendas eficiente usando o Notion AI
+  tool: notion
+  status: pending
+- id: loja-virtual-ia-hostinger
+  title: Como criar uma loja virtual do zero com o Criador de Sites IA da Hostinger
+  tool: hostinger
+  status: pending
+- id: analise-concorrencia-perplexity
+  title: Como fazer benchmarking e análise de concorrentes usando Perplexity AI
+  tool: perplexity
+  status: pending
+- id: resumos-reunioes-produtividade-ia
+  title: Como usar assistentes de IA para gravar, transcrever e resumir reuniões
+  tool: null
+  status: pending
+- id: criacao-lote-carrosseis-canva
+  title: Como produzir carrosséis para Instagram em escala usando Canva e IA
+  tool: canva
+  status: pending
