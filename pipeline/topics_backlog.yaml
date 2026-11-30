@@ -122,7 +122,7 @@
 - id: crm-notion-ia
   title: Como estruturar um CRM de vendas eficiente usando o Notion AI
   tool: notion
-  status: pending
+  status: done
 - id: loja-virtual-ia-hostinger
   title: Como criar uma loja virtual do zero com o Criador de Sites IA da Hostinger
   tool: hostinger
