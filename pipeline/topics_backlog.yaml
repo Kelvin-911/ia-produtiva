@@ -126,7 +126,7 @@
 - id: loja-virtual-ia-hostinger
   title: Como criar uma loja virtual do zero com o Criador de Sites IA da Hostinger
   tool: hostinger
-  status: pending
+  status: done
 - id: analise-concorrencia-perplexity
   title: Como fazer benchmarking e análise de concorrentes usando Perplexity AI
   tool: perplexity
