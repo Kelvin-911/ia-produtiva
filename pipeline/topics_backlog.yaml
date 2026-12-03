@@ -130,7 +130,7 @@
 - id: analise-concorrencia-perplexity
   title: Como fazer benchmarking e análise de concorrentes usando Perplexity AI
   tool: perplexity
-  status: pending
+  status: done
 - id: resumos-reunioes-produtividade-ia
   title: Como usar assistentes de IA para gravar, transcrever e resumir reuniões
   tool: null
