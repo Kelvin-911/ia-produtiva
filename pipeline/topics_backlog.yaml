@@ -134,7 +134,7 @@
 - id: resumos-reunioes-produtividade-ia
   title: Como usar assistentes de IA para gravar, transcrever e resumir reuniões
   tool: null
-  status: pending
+  status: done
 - id: criacao-lote-carrosseis-canva
   title: Como produzir carrosséis para Instagram em escala usando Canva e IA
   tool: canva
