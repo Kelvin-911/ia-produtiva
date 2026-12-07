@@ -139,3 +139,24 @@
   title: Como produzir carrosséis para Instagram em escala usando Canva e IA
   tool: canva
   status: done
+- id: notion-sops-ia
+  title: Como usar o Notion AI para criar SOPs detalhados e padronizar processos
+  tool: notion
+  status: pending
+- id: jasper-newsletter
+  title: 'Jasper AI na geração de newsletters personalizadas: guia completo'
+  tool: jasper
+  status: pending
+- id: perplexity-tendencias-mercado
+  title: 'Análise de tendências de mercado com Perplexity AI: extraindo insights acionáveis'
+  tool: perplexity
+  status: pending
+- id: canva-apresentacoes-automaticas
+  title: Crie apresentações corporativas em minutos usando Canva Magic Studio e IA
+  tool: canva
+  status: pending
+- id: elevenlabs-audiobook
+  title: 'Produza audiobooks profissionais com ElevenLabs: passo a passo para autores
+    independentes'
+  tool: elevenlabs
+  status: pending
