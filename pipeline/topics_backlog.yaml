@@ -142,7 +142,7 @@
 - id: notion-sops-ia
   title: Como usar o Notion AI para criar SOPs detalhados e padronizar processos
   tool: notion
-  status: pending
+  status: done
 - id: jasper-newsletter
   title: 'Jasper AI na geração de newsletters personalizadas: guia completo'
   tool: jasper
