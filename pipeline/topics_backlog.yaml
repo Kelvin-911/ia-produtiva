@@ -146,7 +146,7 @@
 - id: jasper-newsletter
   title: 'Jasper AI na geração de newsletters personalizadas: guia completo'
   tool: jasper
-  status: pending
+  status: done
 - id: perplexity-tendencias-mercado
   title: 'Análise de tendências de mercado com Perplexity AI: extraindo insights acionáveis'
   tool: perplexity
