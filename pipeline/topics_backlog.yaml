@@ -150,7 +150,7 @@
 - id: perplexity-tendencias-mercado
   title: 'Análise de tendências de mercado com Perplexity AI: extraindo insights acionáveis'
   tool: perplexity
-  status: pending
+  status: done
 - id: canva-apresentacoes-automaticas
   title: Crie apresentações corporativas em minutos usando Canva Magic Studio e IA
   tool: canva
