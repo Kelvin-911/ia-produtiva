@@ -154,7 +154,7 @@
 - id: canva-apresentacoes-automaticas
   title: Crie apresentações corporativas em minutos usando Canva Magic Studio e IA
   tool: canva
-  status: pending
+  status: done
 - id: elevenlabs-audiobook
   title: 'Produza audiobooks profissionais com ElevenLabs: passo a passo para autores
     independentes'
