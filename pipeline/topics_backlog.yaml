@@ -160,3 +160,25 @@
     independentes'
   tool: elevenlabs
   status: done
+- id: anuncios-alta-conversao-jasper-ai
+  title: Como criar anúncios de alta conversão para Google e Meta Ads com Jasper AI
+  tool: jasper
+  status: pending
+- id: onboarding-colaboradores-notion-ai
+  title: Como estruturar um portal de onboarding de colaboradores com Notion AI
+  tool: notion
+  status: pending
+- id: pesquisa-palavras-chave-kdp-ia
+  title: Como usar IA para pesquisar palavras-chave e categorias lucrativas no Amazon
+    KDP
+  tool: amazon_livros
+  status: pending
+- id: clonagem-de-voz-elevenlabs-atendimento
+  title: 'Clonagem de voz no ElevenLabs: como humanizar o atendimento ao cliente'
+  tool: elevenlabs
+  status: pending
+- id: infograficos-relatorios-visuais-canva-ia
+  title: Como transformar relatórios em infográficos atraentes usando Canva Magic
+    Studio
+  tool: canva
+  status: pending
