@@ -163,7 +163,7 @@
 - id: anuncios-alta-conversao-jasper-ai
   title: Como criar anúncios de alta conversão para Google e Meta Ads com Jasper AI
   tool: jasper
-  status: pending
+  status: done
 - id: onboarding-colaboradores-notion-ai
   title: Como estruturar um portal de onboarding de colaboradores com Notion AI
   tool: notion
