@@ -172,7 +172,7 @@
   title: Como usar IA para pesquisar palavras-chave e categorias lucrativas no Amazon
     KDP
   tool: amazon_livros
-  status: pending
+  status: done
 - id: clonagem-de-voz-elevenlabs-atendimento
   title: 'Clonagem de voz no ElevenLabs: como humanizar o atendimento ao cliente'
   tool: elevenlabs
