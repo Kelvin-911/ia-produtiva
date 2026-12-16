@@ -167,7 +167,7 @@
 - id: onboarding-colaboradores-notion-ai
   title: Como estruturar um portal de onboarding de colaboradores com Notion AI
   tool: notion
-  status: pending
+  status: done
 - id: pesquisa-palavras-chave-kdp-ia
   title: Como usar IA para pesquisar palavras-chave e categorias lucrativas no Amazon
     KDP
