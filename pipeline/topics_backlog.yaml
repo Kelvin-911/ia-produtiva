@@ -176,7 +176,7 @@
 - id: clonagem-de-voz-elevenlabs-atendimento
   title: 'Clonagem de voz no ElevenLabs: como humanizar o atendimento ao cliente'
   tool: elevenlabs
-  status: pending
+  status: done
 - id: infograficos-relatorios-visuais-canva-ia
   title: Como transformar relatórios em infográficos atraentes usando Canva Magic
     Studio
