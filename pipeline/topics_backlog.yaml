@@ -182,3 +182,26 @@
     Studio
   tool: canva
   status: done
+- id: notion-ai-integracao-slack-respostas-automaticas
+  title: Como integrar Notion AI ao Slack para respostas automáticas e melhorar a
+    comunicação da equipe
+  tool: notion
+  status: pending
+- id: jasper-ai-roteiro-webinar-automatico
+  title: 'Gerando roteiros de webinars com Jasper AI: passo a passo para eventos de
+    alta conversão'
+  tool: jasper
+  status: pending
+- id: perplexity-ai-analise-sentimento-feedback
+  title: Análise de sentimento de feedback de clientes usando Perplexity AI
+  tool: perplexity
+  status: pending
+- id: canva-magic-studio-templates-apresentacoes-webinar
+  title: Criando templates de apresentações para webinars com Canva Magic Studio e
+    IA
+  tool: canva
+  status: pending
+- id: elevenlabs-vozes-assistentes-virtuais-personalizadas
+  title: Como criar vozes personalizadas para assistentes virtuais com ElevenLabs
+  tool: elevenlabs
+  status: pending
