@@ -191,7 +191,7 @@
   title: 'Gerando roteiros de webinars com Jasper AI: passo a passo para eventos de
     alta conversão'
   tool: jasper
-  status: pending
+  status: done
 - id: perplexity-ai-analise-sentimento-feedback
   title: Análise de sentimento de feedback de clientes usando Perplexity AI
   tool: perplexity
