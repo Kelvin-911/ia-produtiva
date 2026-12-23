@@ -195,7 +195,7 @@
 - id: perplexity-ai-analise-sentimento-feedback
   title: Análise de sentimento de feedback de clientes usando Perplexity AI
   tool: perplexity
-  status: pending
+  status: done
 - id: canva-magic-studio-templates-apresentacoes-webinar
   title: Criando templates de apresentações para webinars com Canva Magic Studio e
     IA
