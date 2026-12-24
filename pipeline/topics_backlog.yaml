@@ -200,7 +200,7 @@
   title: Criando templates de apresentações para webinars com Canva Magic Studio e
     IA
   tool: canva
-  status: pending
+  status: done
 - id: elevenlabs-vozes-assistentes-virtuais-personalizadas
   title: Como criar vozes personalizadas para assistentes virtuais com ElevenLabs
   tool: elevenlabs
