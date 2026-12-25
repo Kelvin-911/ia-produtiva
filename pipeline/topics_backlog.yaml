@@ -204,4 +204,4 @@
 - id: elevenlabs-vozes-assistentes-virtuais-personalizadas
   title: Como criar vozes personalizadas para assistentes virtuais com ElevenLabs
   tool: elevenlabs
-  status: pending
+  status: done
