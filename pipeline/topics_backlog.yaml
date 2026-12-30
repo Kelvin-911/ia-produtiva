@@ -218,7 +218,7 @@
 - id: imagens-ebook-ia-canva
   title: Gerando imagens de alta qualidade para e‑books usando IA e Canva Magic Studio
   tool: canva
-  status: pending
+  status: done
 - id: melhorar-abertura-newsletter-ia-jasper
   title: 'Estratégias de IA para aumentar a taxa de abertura de newsletters: segmentação
     inteligente e copy otimizada com Jasper'
